@@ -1,0 +1,4 @@
+method,avg_success,avg_latency,avg_intent,avg_adapt,std_success,std_latency
+standalone_no_lora,0.5189,85.23,0.5718,0.996,0.0111,1.04
+standalone_lora,0.7159,70.8,0.7658,0.885,0.0087,2.18
+federated_lora,0.8524,64.08,0.8941,0.717,0.0107,1.07

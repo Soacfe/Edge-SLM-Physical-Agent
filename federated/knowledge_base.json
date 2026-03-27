@@ -1,0 +1,758 @@
+{
+  "version": 115,
+  "last_updated": "2026-03-27T15:25:41",
+  "aggregated_rounds": 5,
+  "success_patterns": [
+    "VPH_001 Round1 최적 파지력 발견",
+    "속도 제한 0.4m/s 이하 유지 효과적",
+    "VPH_002 Round1 최적 파지력 발견",
+    "VPH_003 Round1 최적 파지력 발견",
+    "VPH_004 Round1 최적 파지력 발견",
+    "VPH_005 Round1 최적 파지력 발견",
+    "VPH_001 Round2 최적 파지력 발견",
+    "VPH_002 Round2 최적 파지력 발견",
+    "VPH_003 Round2 최적 파지력 발견",
+    "VPH_004 Round2 최적 파지력 발견",
+    "VPH_005 Round2 최적 파지력 발견",
+    "VPH_001 Round3 최적 파지력 발견",
+    "VPH_002 Round3 최적 파지력 발견",
+    "VPH_003 Round3 최적 파지력 발견",
+    "VPH_004 Round3 최적 파지력 발견",
+    "VPH_005 Round3 최적 파지력 발견",
+    "VPH_001 Round4 최적 파지력 발견",
+    "VPH_002 Round4 최적 파지력 발견",
+    "VPH_003 Round4 최적 파지력 발견",
+    "VPH_004 Round4 최적 파지력 발견",
+    "VPH_005 Round4 최적 파지력 발견",
+    "VPH_001 Round5 최적 파지력 발견",
+    "VPH_002 Round5 최적 파지력 발견",
+    "VPH_003 Round5 최적 파지력 발견",
+    "VPH_004 Round5 최적 파지력 발견",
+    "VPH_005 Round5 최적 파지력 발견"
+  ],
+  "failure_patterns": [
+    "경로 장애물",
+    "토크 초과"
+  ],
+  "recommended_params": {
+    "max_torque_Nm": 4.5182,
+    "max_force_N": 18.3902,
+    "max_velocity_mps": 0.4,
+    "friction_threshold": 0.3
+  },
+  "agent_contributions": {
+    "VPH_001": {
+      "contribution_score": 0.802,
+      "success_rate": 0.8016
+    },
+    "VPH_002": {
+      "contribution_score": 0.779,
+      "success_rate": 0.7795
+    },
+    "VPH_003": {
+      "contribution_score": 0.812,
+      "success_rate": 0.8123
+    },
+    "VPH_004": {
+      "contribution_score": 0.809,
+      "success_rate": 0.8091
+    },
+    "VPH_005": {
+      "contribution_score": 0.838,
+      "success_rate": 0.8378
+    }
+  },
+  "global_success_rate": 0.8081,
+  "evolution_log": [
+    {
+      "round": 1,
+      "timestamp": "2026-03-10T15:31:56",
+      "num_agents": 5,
+      "global_success_rate": 0.535
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-10T15:31:56",
+      "num_agents": 5,
+      "global_success_rate": 0.6266
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-10T15:31:57",
+      "num_agents": 5,
+      "global_success_rate": 0.7019
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-10T15:31:57",
+      "num_agents": 5,
+      "global_success_rate": 0.7483
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-10T15:31:57",
+      "num_agents": 5,
+      "global_success_rate": 0.8098
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-11T14:47:59",
+      "num_agents": 5,
+      "global_success_rate": 0.545
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-11T14:47:59",
+      "num_agents": 5,
+      "global_success_rate": 0.6253
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-11T14:47:59",
+      "num_agents": 5,
+      "global_success_rate": 0.6942
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-11T14:48:00",
+      "num_agents": 5,
+      "global_success_rate": 0.735
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-11T14:48:00",
+      "num_agents": 5,
+      "global_success_rate": 0.8076
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-11T15:00:14",
+      "num_agents": 5,
+      "global_success_rate": 0.584
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-11T15:00:15",
+      "num_agents": 5,
+      "global_success_rate": 0.6034
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-11T15:00:15",
+      "num_agents": 5,
+      "global_success_rate": 0.6735
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-11T15:00:15",
+      "num_agents": 5,
+      "global_success_rate": 0.74
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-11T15:00:15",
+      "num_agents": 5,
+      "global_success_rate": 0.791
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-11T15:07:31",
+      "num_agents": 5,
+      "global_success_rate": 0.5631
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-11T15:07:32",
+      "num_agents": 5,
+      "global_success_rate": 0.6114
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-11T15:07:32",
+      "num_agents": 5,
+      "global_success_rate": 0.6728
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-11T15:07:32",
+      "num_agents": 5,
+      "global_success_rate": 0.7373
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-11T15:07:32",
+      "num_agents": 5,
+      "global_success_rate": 0.8129
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-11T15:14:06",
+      "num_agents": 5,
+      "global_success_rate": 0.5557
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-11T15:14:06",
+      "num_agents": 5,
+      "global_success_rate": 0.6264
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-11T15:14:06",
+      "num_agents": 5,
+      "global_success_rate": 0.6899
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-11T15:14:07",
+      "num_agents": 5,
+      "global_success_rate": 0.7414
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-11T15:14:07",
+      "num_agents": 5,
+      "global_success_rate": 0.8172
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-23T13:22:35",
+      "num_agents": 5,
+      "global_success_rate": 0.573
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-23T13:22:36",
+      "num_agents": 5,
+      "global_success_rate": 0.6116
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-23T13:22:36",
+      "num_agents": 5,
+      "global_success_rate": 0.6812
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-23T13:22:37",
+      "num_agents": 5,
+      "global_success_rate": 0.7282
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-23T13:22:37",
+      "num_agents": 5,
+      "global_success_rate": 0.7997
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T12:33:20",
+      "num_agents": 5,
+      "global_success_rate": 0.5592
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T12:33:20",
+      "num_agents": 5,
+      "global_success_rate": 0.6251
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T12:33:20",
+      "num_agents": 5,
+      "global_success_rate": 0.6479
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T12:33:20",
+      "num_agents": 5,
+      "global_success_rate": 0.736
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T12:33:21",
+      "num_agents": 5,
+      "global_success_rate": 0.7885
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T12:42:15",
+      "num_agents": 5,
+      "global_success_rate": 0.5683
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T12:42:15",
+      "num_agents": 5,
+      "global_success_rate": 0.6059
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T12:42:15",
+      "num_agents": 5,
+      "global_success_rate": 0.6857
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T12:42:15",
+      "num_agents": 5,
+      "global_success_rate": 0.7163
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T12:42:16",
+      "num_agents": 5,
+      "global_success_rate": 0.7835
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T13:35:06",
+      "num_agents": 5,
+      "global_success_rate": 0.5624
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T13:35:06",
+      "num_agents": 5,
+      "global_success_rate": 0.6282
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T13:35:06",
+      "num_agents": 5,
+      "global_success_rate": 0.6896
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T13:35:07",
+      "num_agents": 5,
+      "global_success_rate": 0.7502
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T13:35:07",
+      "num_agents": 5,
+      "global_success_rate": 0.8121
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T13:41:38",
+      "num_agents": 5,
+      "global_success_rate": 0.5665
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T13:41:39",
+      "num_agents": 5,
+      "global_success_rate": 0.6073
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T13:41:39",
+      "num_agents": 5,
+      "global_success_rate": 0.6723
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T13:41:39",
+      "num_agents": 5,
+      "global_success_rate": 0.7472
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T13:41:40",
+      "num_agents": 5,
+      "global_success_rate": 0.8155
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T13:53:10",
+      "num_agents": 5,
+      "global_success_rate": 0.556
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T13:53:10",
+      "num_agents": 5,
+      "global_success_rate": 0.6082
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T13:53:11",
+      "num_agents": 5,
+      "global_success_rate": 0.6854
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T13:53:11",
+      "num_agents": 5,
+      "global_success_rate": 0.7467
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T13:53:11",
+      "num_agents": 5,
+      "global_success_rate": 0.8341
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T14:02:36",
+      "num_agents": 5,
+      "global_success_rate": 0.545
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T14:02:36",
+      "num_agents": 5,
+      "global_success_rate": 0.5936
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T14:02:37",
+      "num_agents": 5,
+      "global_success_rate": 0.6734
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T14:02:37",
+      "num_agents": 5,
+      "global_success_rate": 0.7461
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T14:02:37",
+      "num_agents": 5,
+      "global_success_rate": 0.8046
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T14:23:36",
+      "num_agents": 5,
+      "global_success_rate": 0.5399
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T14:23:36",
+      "num_agents": 5,
+      "global_success_rate": 0.6194
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T14:23:36",
+      "num_agents": 5,
+      "global_success_rate": 0.6881
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T14:23:36",
+      "num_agents": 5,
+      "global_success_rate": 0.7338
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T14:23:37",
+      "num_agents": 5,
+      "global_success_rate": 0.8149
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T14:47:05",
+      "num_agents": 5,
+      "global_success_rate": 0.5494
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T14:47:05",
+      "num_agents": 5,
+      "global_success_rate": 0.6262
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T14:47:05",
+      "num_agents": 5,
+      "global_success_rate": 0.6861
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T14:47:06",
+      "num_agents": 5,
+      "global_success_rate": 0.7322
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T14:47:06",
+      "num_agents": 5,
+      "global_success_rate": 0.7736
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T12:16:44",
+      "num_agents": 5,
+      "global_success_rate": 0.553
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T12:16:44",
+      "num_agents": 5,
+      "global_success_rate": 0.612
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T12:16:44",
+      "num_agents": 5,
+      "global_success_rate": 0.6534
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T12:16:44",
+      "num_agents": 5,
+      "global_success_rate": 0.7507
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T12:16:45",
+      "num_agents": 5,
+      "global_success_rate": 0.817
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T13:14:48",
+      "num_agents": 5,
+      "global_success_rate": 0.5651
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T13:14:48",
+      "num_agents": 5,
+      "global_success_rate": 0.6166
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T13:14:48",
+      "num_agents": 5,
+      "global_success_rate": 0.6639
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T13:14:49",
+      "num_agents": 5,
+      "global_success_rate": 0.7365
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T13:14:49",
+      "num_agents": 5,
+      "global_success_rate": 0.7969
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T13:29:36",
+      "num_agents": 5,
+      "global_success_rate": 0.5679
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T13:29:36",
+      "num_agents": 5,
+      "global_success_rate": 0.6381
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T13:29:36",
+      "num_agents": 5,
+      "global_success_rate": 0.6835
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T13:29:37",
+      "num_agents": 5,
+      "global_success_rate": 0.7166
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T13:29:37",
+      "num_agents": 5,
+      "global_success_rate": 0.8027
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T13:36:41",
+      "num_agents": 5,
+      "global_success_rate": 0.5793
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T13:36:41",
+      "num_agents": 5,
+      "global_success_rate": 0.6243
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T13:36:41",
+      "num_agents": 5,
+      "global_success_rate": 0.6873
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T13:36:41",
+      "num_agents": 5,
+      "global_success_rate": 0.748
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T13:36:42",
+      "num_agents": 5,
+      "global_success_rate": 0.801
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T13:44:57",
+      "num_agents": 5,
+      "global_success_rate": 0.5468
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T13:44:58",
+      "num_agents": 5,
+      "global_success_rate": 0.6457
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T13:44:58",
+      "num_agents": 5,
+      "global_success_rate": 0.6744
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T13:44:58",
+      "num_agents": 5,
+      "global_success_rate": 0.7401
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T13:44:58",
+      "num_agents": 5,
+      "global_success_rate": 0.8035
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T14:23:59",
+      "num_agents": 5,
+      "global_success_rate": 0.5529
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T14:24:00",
+      "num_agents": 5,
+      "global_success_rate": 0.6205
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T14:24:00",
+      "num_agents": 5,
+      "global_success_rate": 0.6838
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T14:24:00",
+      "num_agents": 5,
+      "global_success_rate": 0.7434
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T14:24:00",
+      "num_agents": 5,
+      "global_success_rate": 0.8017
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T14:59:30",
+      "num_agents": 5,
+      "global_success_rate": 0.5726
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T14:59:30",
+      "num_agents": 5,
+      "global_success_rate": 0.6139
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T14:59:30",
+      "num_agents": 5,
+      "global_success_rate": 0.6873
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T14:59:30",
+      "num_agents": 5,
+      "global_success_rate": 0.7325
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T14:59:31",
+      "num_agents": 5,
+      "global_success_rate": 0.8167
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T15:18:01",
+      "num_agents": 5,
+      "global_success_rate": 0.5602
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T15:18:01",
+      "num_agents": 5,
+      "global_success_rate": 0.5993
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T15:18:02",
+      "num_agents": 5,
+      "global_success_rate": 0.6484
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T15:18:02",
+      "num_agents": 5,
+      "global_success_rate": 0.7661
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T15:18:02",
+      "num_agents": 5,
+      "global_success_rate": 0.7866
+    },
+    {
+      "round": 1,
+      "timestamp": "2026-03-27T15:25:40",
+      "num_agents": 5,
+      "global_success_rate": 0.5436
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-27T15:25:40",
+      "num_agents": 5,
+      "global_success_rate": 0.6346
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-27T15:25:41",
+      "num_agents": 5,
+      "global_success_rate": 0.6772
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-27T15:25:41",
+      "num_agents": 5,
+      "global_success_rate": 0.7596
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-27T15:25:41",
+      "num_agents": 5,
+      "global_success_rate": 0.8081
+    }
+  ]
+}
